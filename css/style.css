@@ -1,0 +1,631 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    transition: 1s ease all;
+}
+
+body{
+    background: rgb(246, 240, 224);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+html{
+    font-size: 18px;
+    font-family: "Mulish", sans-serif;
+    scroll-behavior: smooth;
+}
+
+.hidden{
+    display: none;
+}
+
+/* Viseo */
+.modal-canvas{
+    position: fixed;
+    text-align: center;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.55));
+}
+
+.modal{
+    margin-top: 4rem;
+    padding: 25px;
+    box-shadow: 0 0 20px 0 口#999;
+}
+
+.modal-close{
+    cursor: pointer;
+    color: #000000;
+    text-align: right;
+    padding-bottom: 1rem;
+}
+
+
+/* Header */
+header{
+    font-family: "Oranienbaum", serif;
+    position: fixed;
+    z-index: 10;
+    padding: 0 2rem;
+    height: 5rem;
+}
+
+.navbar{
+    background-color: #e7ad48;
+    width: 100%;
+    margin: 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.navbar .logo{
+    width: 6rem;
+}
+
+.navbar .toogle_btn{
+    color: #fff;
+    font-size: 1.5rem;
+    cursor: pointer;
+    display: none;
+}
+
+.navbar .links{
+    background-color: rgb(255, 149, 0);
+    border: 0.1rem solid;
+    border-radius: 8rem;
+    padding: 18px;
+    display: flex;
+    gap: 1rem;
+}
+
+li{
+    list-style: none;
+}
+
+.navbara{
+    text-decoration: none;
+    color: #000000;
+    font-size: 1.3rem;
+}
+
+.navbara:hover{
+    background: rgba(255, 255, 255, 0.41);
+    border-radius: 16px;
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+    backdrop-filter: blur(2.9px);
+    -webkit-backdrop-filter: blur(2.9px);
+    border: 1px solid rgba(251, 130, 0, 0.3);
+    border-radius: 8rem;
+    padding: 8px;
+    transition: 0.5s;
+}
+
+.action_btn{
+    text-decoration: none;
+    background-color: rgb(0, 0, 0);
+    color: #fff;
+    padding: 0.5rem 1rem;
+    border: none;
+    outline: none;
+    border-radius: 20px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: scale;
+}
+
+.action_btn:hover{
+    scale: 1.05;
+    color: #fff;
+}
+
+.action_btn:active{
+    scale: 0.95;
+}
+
+/* DROPDOWN MENU */
+.dropdown_menu{
+    font-family: "Oranienbaum", serif;
+    display: none;
+    position: absolute;
+    right: 2rem;
+    top: 60px;
+    height: 0;
+    width: 10rem;
+    background: rgba(235, 182, 125);
+    border-radius: 10px;
+    overflow: hidden;
+    transition: height 0.2s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    z-index: 2;
+}
+
+.dropdown_menu li{
+    padding: 0.4rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.dropdown_menu.open{
+    position: fixed;
+    margin-top: 2rem;
+    height: 12.5rem;
+}
+
+.dropdown_menu .action_btn{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+/* About */
+.main{
+    padding-top: 5.5rem;
+}
+
+.about {
+    font-family: "Oranienbaum", serif;
+    display: flex;
+    justify-content: space-between;
+    margin: 2rem 3rem 3rem 3rem;
+    background-color: #ffe4b5;
+    border-radius: 2rem;
+    border: 1px solid white;
+    padding: 2rem;
+}
+
+.about h2 {
+    font-size: 36px;
+    color: #ff6347;
+}
+
+.about p {
+    padding-top: 1rem;
+    padding-bottom: 4rem;
+}
+
+.text_about{
+    display: flex;
+    justify-content: flex-start;
+    flex-direction: column;
+    align-items: start;
+    padding: 2rem;
+}
+
+.btn{
+    font-family: "Oranienbaum", serif;
+    background-color: #efe0ca;
+    color: #160102;
+    border: 2px solid #160102;
+    padding: 1rem 4rem;
+    font-size: 1.5rem;
+    border-radius: 5rem;
+    transition: 0.5s;
+}
+
+.btn:hover{
+    background-color: #160102;
+    color: #efe0ca;
+}
+
+/* Menu */
+.menu{
+    font-family: "Oranienbaum", serif;
+    padding: 0 2rem 0 2rem;
+    text-align: center;
+    width: 100%;
+}
+
+.menu h2{
+    padding-bottom: 2rem;
+    font-size: 10rem;
+}
+
+.block_pizza{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    gap: 1rem;
+}
+
+.menu_block{
+    text-align: left;
+    background-color: #ffe4b5;
+    gap: 5px;
+    border-radius: 2rem;
+    border: 1px solid white;
+    width: 18rem;
+    padding: 1rem 2rem 1rem 1.4rem;
+}
+
+.price{
+    color: #927777;
+    font-size: 1rem;
+}
+
+.menu_block img{
+    width: 16rem;
+}
+
+.block_buy{
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-around;
+    gap: 3rem;
+    padding-top: 0.5rem;
+}
+
+.counter button {
+    font-size: 4rem;
+    font-optical-sizing: auto;
+    font-weight: 500;
+    font-style: normal;
+    text-decoration: none;
+    color: #efe0ca;
+    background-color: #160102;
+    padding: 10px;
+}
+
+.counter {
+    background-color: #160102;
+    width: 5rem;
+    display: flex;
+    justify-content: space-around;
+    flex-direction: row;
+    align-items: center;
+    gap: 2px;
+    border-radius: 24px;
+}
+
+.counter a{
+    color: #fff;
+    font-size: 1.5rem;
+}
+
+.buy_btn{
+    font-family: "Oranienbaum", serif;
+    font-size: 1rem;
+    height: 1.75rem;
+    width: 6rem;
+    border-radius: 16px;
+    background-color: #efe0ca;
+    color: #160102;
+    border: 2px solid #160102;
+}
+
+.buy_btn:hover{
+    background-color: #160102;
+    color: #efe0ca;
+}
+
+.more-btn{
+    font-family: "Oranienbaum", serif;
+    margin-top: 3rem;
+    margin-bottom: 5rem;
+    font-size: 2rem;
+    width: 20rem;
+    border-radius: 5rem;
+    background-color: #efe0ca;
+    color: #160102;
+    border: 2px solid #160102;
+}
+
+.more-btn:hover{
+    background-color: #160102;
+    color: #efe0ca;
+}
+
+/* video */
+.welcome{
+    font-family: "Oranienbaum", serif;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: rgb(247, 247, 247);
+}
+
+.welcome_text{
+    text-align: center;
+}
+
+.welcome_header{
+    font-size: 48px;
+    margin-bottom: 20px;
+}
+
+.welcome_button{
+    font-family: "Oranienbaum", serif;
+    margin-top: 20px;
+    display: inline-block;
+    text-decoration: none;
+    padding: 20px 60px;
+    background-color: #3c47da;
+    color: #fff;
+    border-radius: 100px;
+    border: 1px solid transparent;
+    text-transform: uppercase;
+    font-weight: bold;
+}
+
+.welcome_button:hover{
+    background-color: #1a2181;
+    box-shadow: 5px 5px 5px 0 #520b94;
+}
+
+.welcome_image{
+    max-width: 500px;
+    border-radius: 20px;
+}
+
+.video{
+    padding: 55px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 50px;
+}
+
+.video_top h1{
+    border-bottom: 2px solid #000000;
+    padding: 20px;
+    margin-bottom: 40px;
+}
+
+.video_content iframe{
+    border-radius: 10px;
+    min-width: 380px;
+    min-height: 100px;
+}
+
+.buttonplay{
+    background-color: white;
+    border: 2px solid #f1c40f;
+    color: #f1c40f;
+    width: 10rem;
+    border-radius: 70px;
+    padding: 16px 32px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 16px;
+    margin: 4px 2px;
+    transition-duration: 0.4s;
+    cursor: pointer;
+}
+
+.buttonplay:hover {
+    background-color: #f1c40f;
+    color: white;
+}
+
+
+/* Review */
+.reviews {
+    font-family: "Oranienbaum", serif;
+    color: rgb(0, 0, 0);
+    padding: 50px;
+}
+
+.reviews h2 {
+    text-align: center;
+    font-size: 36px;
+    margin-bottom: 30px;
+}
+
+.reviews-container {
+    gap: 3rem;
+    display: flex;
+    overflow: hidden;
+    width: 100%;
+}
+
+.review {
+    background-color: #ffe4b5;
+    border-radius: 2rem;
+    border: 1px solid white;
+    width: 20rem;
+    padding: 20px;
+    transition: transform 0.5s ease;
+}
+
+.review p {
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+.review-author {
+    margin-top: 20px;
+    font-weight: bold;
+}
+
+.review-nav {
+    text-align: center;
+    margin-top: 3rem;
+}
+
+.review-nav button {
+    font-family: "Oranienbaum", serif;
+    width: 8rem;
+    font-size: 1rem;
+    border-radius: 1rem;
+    background-color: #ff4500;
+    border: none;
+    padding: 10px;
+    color: white;
+    cursor: pointer;
+}
+
+/* FAQs */
+.faqs{
+    font-family: "Oranienbaum", serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 2rem;
+    padding-bottom: 3rem;
+    width: 80%;
+    margin: 0 auto;
+}
+
+.title{
+    font-size: 1.5rem;
+    margin: 2rem 0rem;
+}
+
+.faq{
+    width: 600px;
+    margin-top: 2rem;
+    padding-bottom: 1rem ;
+    border-bottom: 2px solid #fff;
+    cursor: pointer;
+}
+
+.question{
+    color: rgb(0, 0, 0);
+    font-size: 1rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.answer{
+    color: rgb(0, 0, 0);
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 1.4s ease;
+}
+
+.answer p{
+    padding-top: 1rem;
+    line-height: 1.6;
+    font-size: 1rem;
+}
+
+.faq.active .answer{
+    max-height: 300px;
+}
+
+.faq.active .fa-angle-up{
+    transform: rotate(180deg);
+}
+
+.fa-angle-up{
+    transition: transform 0.5s ease-in;
+}
+
+/* footer */
+footer{
+    font-family: "Oranienbaum", serif;
+    padding: 30px;
+    background-color: #e7ad48;
+    color: #fff;
+    font-weight: 300;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+.footer_left{
+    display: flex;
+    flex-direction: column;
+    max-width: 400px;
+}
+
+.footer_logo{
+    display: flex;
+    font-size: 3.5rem;
+}
+
+.footer_left p{
+    margin: 30px 0;
+}
+
+.footer_right{
+    display: flex;
+}
+
+.footer_list{
+    padding: 10px;
+    margin: 10px;
+}
+
+.footer_list p{
+    font-weight: bold;
+    padding: 20px 0;
+}
+
+.footer_list ul{
+    list-style: none;
+}
+
+.footer_list ul li a{
+    color: #fff;
+    display: block;
+    padding: 15px 20px;
+    padding-left: 0;
+    text-decoration: none;
+}
+
+@media(max-width: 900px){
+    /* dropdown */
+    .navbar .links, .navbar .action_btn{
+        display: none;
+    }
+    .navbar .toogle_btn{
+        display: block;
+        color: black;
+    }
+    .dropdown_menu{
+        display: block;
+    }
+
+    .about img {
+        display: none;
+    }
+
+    .welcome_image{
+        display: none;
+    }
+
+    .video_content iframe {
+        border-radius: 10px;
+        width: 500px;
+        min-width: 380px;
+        min-height: 100px;
+    }
+    
+    /* FAQs */
+    .title{
+        font-size: 1.5rem;
+        text-align: center;
+        margin: 2rem 0rem;
+    }
+
+    .faq{
+        width: 500px;
+        margin-top: 2rem;
+        padding-bottom: 1rem ;
+        border-bottom: 2px solid #fff;
+        cursor: pointer;
+    }
+
+    .question{
+        color: rgb(0, 0, 0);
+        font-size: 1rem;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    /* footer */
+    #footer_list1{
+        display: none;
+    }
+}
